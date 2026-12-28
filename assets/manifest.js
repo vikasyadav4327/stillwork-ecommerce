@@ -1,0 +1,1 @@
+export const photoAssets=["bookends-ink.jpg", "bookends-sand.jpg", "cable-charcoal.jpg", "cable-sand.jpg", "clock-chalk.jpg", "clock-olive.jpg", "cup-chalk.jpg", "cup-terra.jpg", "hero-v3.jpg", "lamp-ink.jpg", "lamp-sage.jpg", "mat-forest.jpg", "mat-sand.jpg", "notebook-ink.jpg", "notebook-moss.jpg", "tray-clay.jpg", "tray-oat.jpg"];
