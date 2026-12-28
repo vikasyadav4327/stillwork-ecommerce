@@ -5,6 +5,10 @@ A small studio retailer needs a distinctive shopping experience, an accurate var
 
 ![Actual working desktop storefront](screenshots/Stillwork-V3-Hero.png)
 
+## Hosted fictional backend preview
+
+The optional visitor-isolated ephemeral Python/SQLite adaptation is documented in [HOSTED_DEMO.md](HOSTED_DEMO.md). It uses the same tested transaction functions with separate synthetic demo workspaces; it is not a real store, shared admin, live payment or confirmed deployment.
+
 ## Run on your computer
 Python 3.10+; standard library only. Open a terminal in the project folder, then:
 ```sh

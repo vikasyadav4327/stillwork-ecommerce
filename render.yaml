@@ -1,0 +1,12 @@
+# Only a fictional, isolated ephemeral portfolio demonstration.
+services:
+  - type: web
+    name: stillwork-ecommerce-demo
+    runtime: python
+    plan: free
+    buildCommand: python -m py_compile server.py hosted_server.py
+    startCommand: python hosted_server.py --render
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
