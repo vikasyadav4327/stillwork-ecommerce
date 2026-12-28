@@ -1,5 +1,9 @@
 # STILLWORK / Studio — retail storefront and local order lifecycle
-**Independent design and engineering case study · fictional workspace objects · local only**
+**Independent design and engineering case study | fictional workspace objects | local and hosted demos**
+
+**[Open the verified live backend demo](https://stillwork-ecommerce.onrender.com/)**
+
+The free host can take time to wake up. No real purchases, payments, delivery or personal details are accepted; each visitor gets a separate synthetic workspace.
 
 A small studio retailer needs a distinctive shopping experience, an accurate variant inventory and a reliable way to review and fulfill orders. This project is a full redesign of an earlier static demo: original studio-rendered assets, an editorial product story, actionable collection browsing, cart, explicit fictional order confirmation, server-calculated pricing, transactional stock, durable order records and a compact operations console.
 
@@ -7,7 +11,7 @@ A small studio retailer needs a distinctive shopping experience, an accurate var
 
 ## Hosted fictional backend preview
 
-The optional visitor-isolated ephemeral Python/SQLite adaptation is documented in [HOSTED_DEMO.md](HOSTED_DEMO.md). It uses the same tested transaction functions with separate synthetic demo workspaces; it is not a real store, shared admin, live payment or confirmed deployment.
+The [live Render Free demo](https://stillwork-ecommerce.onrender.com/) uses the same tested Python/SQLite transaction functions with isolated visitor workspaces. A first request after inactivity may need extra time to wake the service. Demo records are ephemeral and can reset when the service sleeps, restarts or the visitor resets the workspace; never enter personal information. A live HTTPS smoke test on December 28, 2026 verified synthetic checkout, inventory decrement and cancellation/restock, two-visitor isolation, secure session cookies and CSRF enforcement. It is not a real store, shared admin or live payment service. See [HOSTED_DEMO.md](HOSTED_DEMO.md) for deployment and scope.
 
 ## Run on your computer
 Python 3.10+; standard library only. Open a terminal in the project folder, then:
